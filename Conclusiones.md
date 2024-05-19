@@ -11,12 +11,14 @@ El análisis realizado sugiere que no existe una única solución óptima para t
 
 ### Posibles Mejoras:
 
-- Implementación de Cachés: Implementar mecanismos de caché inteligentes podría reducir significativamente los tiempos de acceso a datos, especialmente para ISAM y Extendible Hashing donde las operaciones pueden beneficiarse de un rápido acceso a los datos recientemente utilizados.
+- **Implementación de Cachés**: Implementar mecanismos de caché inteligentes podría reducir significativamente los tiempos de acceso a datos, especialmente para ISAM y Extendible Hashing donde las operaciones pueden beneficiarse de un rápido acceso a los datos recientemente utilizados.
   
-- Optimización de Algoritmos de Balanceo en AVL: Mejorar los algoritmos de rotación y balanceo en los AVL Files podría ofrecer mejoras en el rendimiento de inserción y eliminación.
+- **Optimización de Algoritmos de Balanceo en AVL**: Mejorar los algoritmos de rotación y balanceo en los AVL Files podría ofrecer mejoras en el rendimiento de inserción y eliminación.
 
-- Optimización de "Range_search" en ISAM: Mejorar el algoritmo de búsqueda por rango en la estructura del ISAM, para que de esta manera sea mucho más efectivo, ya que el algoritmo actual utiliza una función sencilla.
+- **Optimización de "Range_search" en ISAM**: Mejorar el algoritmo de búsqueda por rango en la estructura del ISAM, para que de esta manera sea mucho más efectivo, ya que el algoritmo actual utiliza una función sencilla.
   
-- Híbridos de Estructuras de Datos: Experimentar con estructuras híbridas que combinen las fortalezas de los diferentes métodos puede ofrecer un equilibrio entre eficiencia en la inserción, eliminación y búsqueda.
+- **Híbridos de Estructuras de Datos**: Experimentar con estructuras híbridas que combinen las fortalezas de los diferentes métodos puede ofrecer un equilibrio entre eficiencia en la inserción, eliminación y búsqueda.
   
-- Ajustes Dinámicos en Extendible Hashing: Optimizar el proceso de división y fusión de buckets para adaptarse mejor a los patrones cambiantes de carga de datos.
+- **Ajustes Dinámicos en Extendible Hashing**: Optimizar el proceso de división y fusión de buckets para adaptarse mejor a los patrones cambiantes de carga de datos.
+
+- **Incremento Dinámico de la Profundidad Global**: Permitir que la profundidad global se incremente dinámicamente en lugar de tener un límite fijo. Esto reduce la frecuencia de desbordamientos de buckets, distribuye mejor los registros y evita relinkear todos los indices, (aunque la implementación de ello es más complicada). 
