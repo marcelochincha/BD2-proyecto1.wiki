@@ -1,1 +1,0 @@
-[Datos](https://github.com/marcelochincha/BD2-proyecto1/wiki/Datos)
