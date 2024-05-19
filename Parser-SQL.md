@@ -33,14 +33,3 @@ El parser SQL se implmenta en la clase database, la cual utiliza un método simp
         return "Invalid table type";
     }
 ```
-
-Parte de código de creación de tabla.
-
-Comandos Disponibles:
-```Mysql
-CREATE TABLE datitos FROM FILE dataA.csv using index AVL
-SELECT * FROM datitos WHERE CustomerID = 109318
-SELECT * FROM datitos WHERE CustomerID BETWEEN 109000 AND 109888
-INSERT INTO table_name VALUES (...)
-DELETE FROM datitos WHERE CustomerID = 109346
-```
